@@ -1,0 +1,65 @@
+body {
+  background-color: #f7ecde;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-title {
+  color: #352e28;
+  font-size: 3rem;
+  position: relative;
+}
+
+.main-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 220px;
+  height: 4px;
+  background-color: #fec260;
+}
+
+.form-section {
+  background-color: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+  color: #352e28;
+}
+
+.btn-submit {
+  background-color: #d1512d;
+  color: white;
+  transition: all 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #bb4120;
+}
+
+.table thead {
+  background-color: #352e28;
+  color: #fff;
+}
+
+.visit-btn {
+  background-color: #9eb23b;
+  color: white;
+  border: none;
+}
+
+.visit-btn:hover {
+  background-color: #8a9e23;
+}
+
+.delete-btn {
+  background-color: #eb1d36;
+  color: white;
+  border: none;
+}
+
+.delete-btn:hover {
+  background-color: #d30820;
+}
